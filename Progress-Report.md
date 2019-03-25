@@ -1,5 +1,3 @@
-# Progress Report
-
 # Week 1
 
 ## March 18, 2019
