@@ -30,7 +30,7 @@ virtual EvaluationTopology CreateScenario (std::string aqm, bool isBql) = 0;
 There is no way to define this function in the aqm-eval-suite-runner.cc file so we did not proceed with this approach either.
 
 # Week 3
-* We created a new file aqm-list-helper.h in the helper folder of aqm-eval-suite and created a list (vector) of AQMs and defined the RemoveAQM and addAQM methods in that file. We imported this file to aqm-eval-suite-helper.cc and aqm-eval-suite-runner.cc and tried to run the code. The output with addAQM worked but we got the following error:
+* We created a new file aqm-list-helper.h in the helper folder of aqm-eval-suite and created a list (vector) of AQMs and defined the RemoveAQM and addAQM methods in that file. We imported this file to aqm-eval-suite-helper.cc and aqm-eval-suite-runner.cc and tried to run the code. The output with addAQM did not work and because of still having discrepancies between value of nAQM in aqm-eval-suite-runner.cc and aqm-eval-suite-helper.cc. We also got the following error:
 ```
 *** Error in `/home/ishaan/NITK/Projects/ACN/ns-3-dev-git/build/src/aqm-eval-suite/examples/ns3-dev-aqm-eval-suite-runner-debug': free(): invalid pointer: 0x0000000000844420 ***
 ======= Backtrace: =========
